@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Chi tiết sách</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>📚 Nhà Sách Online</h1>
+</header>
+
+<div class="detail">
+
+<h2 id="title"></h2>
+<img id="image">
+<p id="desc"></p>
+
+</div>
+
+<script>
+
+const data = {
+
+dacnhantam:{
+title:"Đắc Nhân Tâm",
+img:"https://images-na.ssl-images-amazon.com/images/I/81WcnNQ-TBL.jpg",
+desc:"Cuốn sách kinh điển về nghệ thuật giao tiếp và đối nhân xử thế."
+},
+
+nhagiakim:{
+title:"Nhà Giả Kim",
+img:"https://images-na.ssl-images-amazon.com/images/I/71aFt4+OTOL.jpg",
+desc:"Hành trình đi tìm kho báu và khám phá ý nghĩa cuộc sống."
+},
+
+tuoitre:{
+title:"Tuổi Trẻ Đáng Giá Bao Nhiêu",
+img:"https://images-na.ssl-images-amazon.com/images/I/81-QB7nDh4L.jpg",
+desc:"Cuốn sách truyền cảm hứng cho giới trẻ về cách sống và học tập."
+},
+
+thinkgrow:{
+title:"Think and Grow Rich",
+img:"https://images-na.ssl-images-amazon.com/images/I/71UwSHSZRnS.jpg",
+desc:"Cuốn sách nổi tiếng về tư duy làm giàu."
+},
+
+atomic:{
+title:"Atomic Habits",
+img:"https://images-na.ssl-images-amazon.com/images/I/81bsw6fnUiL.jpg",
+desc:"Phương pháp xây dựng thói quen tốt và loại bỏ thói quen xấu."
+},
+
+money:{
+title:"The Psychology of Money",
+img:"https://images-na.ssl-images-amazon.com/images/I/71KilybDOoL.jpg",
+desc:"Những bài học về tài chính và cách con người suy nghĩ về tiền."
+}
+
+}
+
+const params=new URLSearchParams(window.location.search)
+
+const book=params.get("book")
+
+document.getElementById("title").innerText=data[book].title
+document.getElementById("image").src=data[book].img
+document.getElementById("desc").innerText=data[book].desc
+
+</script>
+
+</body>
+</html>
